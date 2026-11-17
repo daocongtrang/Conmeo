@@ -1,0 +1,45 @@
+body{
+    background-color:olive;
+}
+.firstbutton
+{
+    border-radius : 5px;
+    padding: 5px 5px;
+    background-color : violet;
+    text-align: center; 
+    margin: 20px 350px;
+}
+.best
+{
+  color: skyblue;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.secondbutton {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.secondbutton li {
+    background-color: gray;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.secondbutton li a {
+    text-decoration: none;
+    background: gray;
+    transition: 0.3s background-color;
+}
+.secondbutton li:hover {
+    background-color: red;
+}
+.secondbutton li:hover a{
+    background-color: red;
+    transition: 0ms;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
