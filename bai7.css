@@ -1,0 +1,20 @@
+
+.button{
+    display: flex;
+    margin: 10px 0;
+    gap:10px;
+}
+ul{
+    padding-left: 0%;
+}
+.button li{
+  height:20px;
+  width: 100px;  
+  display: flex;
+   align-items: center;
+  justify-content: center;
+  list-style: none;
+  background-color: aqua;
+  border-radius: 2px;
+  padding: 6px 12px;
+}
