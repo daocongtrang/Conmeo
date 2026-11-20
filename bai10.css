@@ -1,0 +1,34 @@
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: xx-large;
+}
+form{
+    display: flex;
+     gap: 20px;
+     flex-wrap: wrap;
+}
+.text1{
+    height: 30px;
+    width: 400px;
+    padding-left: 30px;
+    border: 0.5px solid black;
+}
+.text2{
+    height: 30px;
+    width: 875px;
+    border: 0.5px solid black;
+    padding-left: 10px;
+}
+.text3{
+    height: 400px;
+    width: 885px;
+    border: 0.5px solid black;
+    padding-top: 10px;
+}
+.button{
+    display: flex;
+    gap: 0px 500px;
+}
+.button p{
+    opacity: 0.75;
+}

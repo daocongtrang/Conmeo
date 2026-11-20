@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul{
+    list-style: none;
+}
+
+.container{
+    width: 1100px;
+    margin: 30px auto;
+    display: flex;
+    gap: 40px;
+}
+
+.left{
+    flex: 0.8;
+}
+
+.right{
+    flex: 1;
+}
+
+.imagebox{
+    width: 100%;
+    height: 300px;
+
+    background-image: url("hinh-nen-may-tinh-4k-3.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+h1{
+    font-family: "Times New Roman", serif;
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.line{
+    width: 60px;
+    height: 4px;
+    background-color: skyblue;
+    margin-bottom: 25px;
+}
+
+p{
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+h2{
+    margin-bottom: 20px;
+}
+
+.choose-list{
+    display: flex;
+    gap: 40px;
+}
+
+.leftlist,
+.rightlist{
+    flex: 1;
+}
+
+.leftlist li,
+.rightlist li{
+    margin-bottom: 12px;
+    color: #777;
+}
+
+.choose-list i{
+    color: #4fa2fb;
+    margin-right: 8px;
+}
