@@ -1,0 +1,117 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    border:2px solid black;
+    box-sizing: border-box;
+    height: 700px;
+}
+.con{
+    display: flex;
+}
+.left{
+    flex:20%;
+    border-right: 2px solid black;
+    height: 100%;
+}
+.right{
+    flex: 80%;
+    display: flex;
+    align-items: center;
+}
+.picturebox{
+    background-image:url(hinh-nen-may-tinh-4k-3.jpg);
+    background-size: 120%;
+    height:100px;
+    width:px;
+}
+.picturebox2{
+    background-image:url(image.jpg);
+    background-size:80%;
+    background-position: center;
+    height:100px;
+    width:400px;
+}
+h1{
+    display: flex;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+span{
+    margin-left: 150px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: xx-large;
+}
+hr{
+    border:1px solid black;
+}
+ul{
+    list-style: none;
+    margin-left:0px;
+    padding: 0%;
+}
+li{
+    width: 212px;
+    border: 2px solid black;
+}
+ .box{
+    width:auto;
+    border: 2px solid black;
+    position: relative;
+}
+.menu{
+    display:none;
+   /* position:absolute;*/
+    top:100%;
+    left:0;
+    width:100%;
+}
+.menu li{
+    width:100%;
+    height:40px;
+    line-height:40px;
+    border:1px solid black;
+    background:white;
+}
+
+.menu li:hover{
+    background:#e0e0e0;
+}
+.box:hover .menu{
+    display:block;
+}
+h1{
+    padding-top:0px;
+}
+.textright{
+    flex: 80%;
+    border-left: 3px solid black;
+}
+.textleft{
+    flex: 20%;
+}
+p{
+    padding-left: 10px;
+    margin-top:5px;
+}
+.imagebox{
+    background-image:url(images.jpg) ;
+    background-size:cover;
+    background-position: center;
+    height: 200px;
+    width: 300px;
+    margin-left: 55%;
+    margin-right: 20px;
+    margin-bottom:0%;
+    float:inline-end;
+}
+.fix2{
+    margin-bottom: 10px;
+}
+h4,b{
+    padding-left: 10px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
