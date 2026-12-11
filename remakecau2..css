@@ -1,0 +1,48 @@
+.container{
+    display: flex;
+}
+.left,.right{
+    flex: 50%;
+}
+label{
+    display: inline-block;
+    width: 90px;
+    flex-shrink: 0;
+}
+.size{
+    width: 200px;
+}
+.fix{
+    margin-top: 10px;
+    margin-left: 50px;
+}
+.button{
+    display:flex;
+    gap: 100px;
+    margin-top: 20px;
+    margin-left: 150px;
+}
+.butt{
+    width: 90px;
+    background-color:white;
+    border-radius: 3px;
+}
+h1{
+    text-align: center;
+}
+.line{
+    display: flex;
+}
+hr{
+    flex: 1;
+    height: 0.5px;
+    margin-top: 25px;
+}
+.tbl{
+    width: 1000px;
+    margin-top:0px;
+    padding-top:0px;
+}
+body{
+    background-color: yellow;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cau2.css">
+    <title>Thông tin khách hàng</title>
+</head>
+<body>
+    <section class="header-title">
+        <p>Thông tin khách hàng</p>
+        <hr>
+    </section>
+
+    <form method="post" action=""> 
+        <section class="row">
+            <footer class="left">
+                <ul> 
+                    <li><span>Số CCCD</span> <input type="text" name="cccd" value="" class="textinput"></li>
+                    <li><span>Họ Tên</span> <input type="text" name="hoten" value="" class="textinput fix"></li>
+                    <li><span>Địa chỉ</span> <input type="text" name="diachi" value="" class="textinput fix"></li>
+                </ul>
+            </footer>  
+            <footer class="right">
+                <ul>
+                    <li>
+                        <span>Giới tính</span> 
+                        <select name="gioitinh" class="textinput">
+                            <option value="nam">Nam</option>
+                            <option value="nu">Nữ</option>
+                        </select>
+                    </li>
+                    <li><span>Số điện thoại</span> <input type="text" name="sdt" value="" class="textinput"></li>
+                </ul>
+            </footer>  
+        </section>
+
+        <div >
+            <input type="submit" name="them" value="Thêm">
+            <input type="submit" name="sua" value="Sửa">
+            <input type="submit" name="xoa" value="Xóa">
+            <input type="submit" name="thoat" value="Thoát">
+        </div>
+    </form>
+</body>
+</html>

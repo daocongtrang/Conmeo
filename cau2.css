@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+section {
+    display: flex;
+}
+
+/* Căn tiêu đề và đường kẻ ngang thẳng hàng */
+.header-title {
+    align-items: center;
+    gap: 10px;
+}
+
+.header-title p {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+hr {
+    background-color: black;
+    border: none;
+    flex: 1;
+    height: 1px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.left, .right {
+    flex: 50%;
+}
+
+ul {
+    list-style: none; /* Bỏ dấu chấm tròn mặc định của ul */
+    padding: 0;
+    margin: 0;
+}
+
+ul li {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+
+/* Cố định chiều rộng nhãn để các ô input thẳng hàng dọc */
+ul li span {
+    display: inline-block;
+    width: 110px;
+}
+
+.right .textinput, .left .textinput {
+    width: 300px;
+    height: 28px;
+    padding: 4px 8px;
+}

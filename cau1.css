@@ -1,0 +1,36 @@
+section{
+    padding-left: 300px;
+    margin-bottom: 10px;
+}
+label{
+    display: inline-block;
+    width: 100px;
+    flex-shrink: 0;
+    margin-bottom: 20px;
+}
+.fix{
+    margin-bottom: 20px;
+}
+.button{
+    gap: 50px;
+    margin-left: 50px;
+    width: 100px;
+    background-color: white;
+    
+}
+.e{
+    display: flex;
+}
+.text{
+    width: 250px;
+}
+h1{
+    text-align: center;
+}
+p{
+    text-align: center;
+    font-size:large;
+}
+body{
+    background-color: aqua;
+}

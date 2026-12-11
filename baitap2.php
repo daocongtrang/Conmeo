@@ -31,7 +31,7 @@
             </li>
              <li class="box">Hồ sơ nhân viên
                 <ul class="menu">
-                    <li><a href="http://localhost/baitapltweb/danhsach.php">Danh sách</a></li>
+                    <li><a href="http://localhost/Conmeo/danhsach.php">Danh sách</a></li>
                     <li>Xem hồ sơ</li>
                     <li>Thêm hồ sơ</li>
                     <li>Sửa hồ sơ</li>
